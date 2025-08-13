@@ -1,0 +1,93 @@
+
+
+.producto-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+/* Efecto cuando está destacado */
+.producto-card.destacado {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  border-color: #feca57;
+  animation: pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(254, 202, 87, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(254, 202, 87, 0.8);
+  }
+}
+
+/* Número del producto */
+.numero {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9em;
+  min-width: 40px;
+  text-align: center;
+}
+
+/* Contenido principal */
+.contenido {
+  flex: 1;
+}
+
+.nombre {
+  margin: 0 0 5px 0;
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+.descripcion {
+  margin: 0;
+  font-size: 0.85em;
+  opacity: 0.8;
+  font-style: italic;
+}
+
+/* Icono decorativo */
+.icono {
+  font-size: 1.5em;
+  opacity: 0.7;
+  transition: transform 0.3s ease;
+}
+
+.producto-card:hover .icono {
+  transform: scale(1.2) rotate(5deg);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .producto-card {
+    padding: 15px;
+    gap: 10px;
+  }
+  
+  .nombre {
+    font-size: 1.1em;
+  }
+  
+  .icono {
+    font-size: 1.3em;
+  }
+}
